@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b19d6faaf28814b439b0aaf467ebd219
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 163338
+  packageName: FORTRESS DEFENSE - COMPLETE GAME
+  packageVersion: 2.0
+  assetPath: Assets/_FD/Animation/GUI/logo.controller
+  uploadId: 458586

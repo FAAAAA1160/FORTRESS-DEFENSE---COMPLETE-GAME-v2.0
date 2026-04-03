@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 352a532c4aab9264f86af2fa9d9775b4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 163338
+  packageName: FORTRESS DEFENSE - COMPLETE GAME
+  packageVersion: 2.0
+  assetPath: Assets/_FD/Animation/UI/Helper-swipe camera.controller
+  uploadId: 458586

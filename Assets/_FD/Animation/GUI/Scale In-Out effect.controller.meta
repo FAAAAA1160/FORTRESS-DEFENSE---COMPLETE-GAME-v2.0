@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bdd2180eecc74c440b03ff6288fb1018
+timeCreated: 1466242087
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 163338
+  packageName: FORTRESS DEFENSE - COMPLETE GAME
+  packageVersion: 2.0
+  assetPath: Assets/_FD/Animation/GUI/Scale In-Out effect.controller
+  uploadId: 458586

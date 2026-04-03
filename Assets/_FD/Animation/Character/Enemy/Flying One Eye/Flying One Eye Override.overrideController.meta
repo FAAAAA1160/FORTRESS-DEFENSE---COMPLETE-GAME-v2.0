@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bd01656219cbe5849b00df3b7a90e2c9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 22100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 163338
+  packageName: FORTRESS DEFENSE - COMPLETE GAME
+  packageVersion: 2.0
+  assetPath: Assets/_FD/Animation/Character/Enemy/Flying One Eye/Flying One Eye Override.overrideController
+  uploadId: 458586

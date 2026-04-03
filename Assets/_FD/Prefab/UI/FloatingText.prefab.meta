@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1d0f464bdf98b448db66d24f73bff7fb
+timeCreated: 1481987371
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 163338
+  packageName: FORTRESS DEFENSE - COMPLETE GAME
+  packageVersion: 2.0
+  assetPath: Assets/_FD/Prefab/UI/FloatingText.prefab
+  uploadId: 458586

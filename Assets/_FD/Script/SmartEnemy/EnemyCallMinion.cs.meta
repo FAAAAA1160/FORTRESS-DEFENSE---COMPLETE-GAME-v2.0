@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 477d5fc7a1df6f6469f8d5ee1379dc5f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 163338
+  packageName: FORTRESS DEFENSE - COMPLETE GAME
+  packageVersion: 2.0
+  assetPath: Assets/_FD/Script/SmartEnemy/EnemyCallMinion.cs
+  uploadId: 458586

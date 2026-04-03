@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 6a17325b7e6dbed4ab1fa36cb69a48a6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 163338
+  packageName: FORTRESS DEFENSE - COMPLETE GAME
+  packageVersion: 2.0
+  assetPath: Assets/_FD/Script/SmartEnemy/CheckTargetHelper.cs
+  uploadId: 458586

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3e012391295d40c42a53b5362f180a3a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 163338
+  packageName: FORTRESS DEFENSE - COMPLETE GAME
+  packageVersion: 2.0
+  assetPath: Assets/_FD/Prefab/System/CharacterManager.prefab
+  uploadId: 458586

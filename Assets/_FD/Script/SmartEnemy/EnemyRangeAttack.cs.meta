@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: c2e94074a36271342bc9710f5a6fae5a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 163338
+  packageName: FORTRESS DEFENSE - COMPLETE GAME
+  packageVersion: 2.0
+  assetPath: Assets/_FD/Script/SmartEnemy/EnemyRangeAttack.cs
+  uploadId: 458586

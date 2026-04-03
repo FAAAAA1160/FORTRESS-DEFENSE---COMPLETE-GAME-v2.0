@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2b941b28abcf29843b587d744625bfb3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 22100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 163338
+  packageName: FORTRESS DEFENSE - COMPLETE GAME
+  packageVersion: 2.0
+  assetPath: Assets/_FD/Animation/Character/Enemy/Snail Raider/Snail Raider Override.overrideController
+  uploadId: 458586

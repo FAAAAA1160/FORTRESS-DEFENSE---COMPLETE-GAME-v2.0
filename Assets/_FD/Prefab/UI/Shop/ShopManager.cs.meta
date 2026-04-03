@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 8f3a964a248fd5c46bdc17d2a80884bc
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 163338
+  packageName: FORTRESS DEFENSE - COMPLETE GAME
+  packageVersion: 2.0
+  assetPath: Assets/_FD/Prefab/UI/Shop/ShopManager.cs
+  uploadId: 458586

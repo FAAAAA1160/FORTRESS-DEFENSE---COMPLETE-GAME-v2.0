@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 371ce57912cd53d45904e49b407d1afd
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 163338
+  packageName: FORTRESS DEFENSE - COMPLETE GAME
+  packageVersion: 2.0
+  assetPath: Assets/_FD/Animation/GUI/BlackscreenUI.controller
+  uploadId: 458586

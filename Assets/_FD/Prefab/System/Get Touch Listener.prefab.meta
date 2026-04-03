@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 843d467a383f54a4ea37cd9886573df4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 163338
+  packageName: FORTRESS DEFENSE - COMPLETE GAME
+  packageVersion: 2.0
+  assetPath: Assets/_FD/Prefab/System/Get Touch Listener.prefab
+  uploadId: 458586

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 235e1988c478532419a26cb907e58905
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 22100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 163338
+  packageName: FORTRESS DEFENSE - COMPLETE GAME
+  packageVersion: 2.0
+  assetPath: Assets/_FD/Animation/Character/Player/Archer 04/Archer 4 override.overrideController
+  uploadId: 458586

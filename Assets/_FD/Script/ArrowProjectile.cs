@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -91,7 +91,7 @@ public class ArrowProjectile : Projectile, IListener, ICanTakeDamage
             if (transform.position.y < disableAtYPos)
             {
                 SoundManager.PlaySfx(soundHitNothing, soundHitNothingVolume);
-                StartCoroutine(DestroyProjectile(3));
+                StartCoroutine(DestroyProjectile(0));  // 立即消失
                 isHit = true;
             }
         }
@@ -147,13 +147,13 @@ public class ArrowProjectile : Projectile, IListener, ICanTakeDamage
     public void TakeDamage(float damage, Vector2 force, Vector2 hitPoint, GameObject instigator, BODYPART bodyPart = BODYPART.NONE)
     {
         SoundManager.PlaySfx(soundHitNothing, soundHitNothingVolume);
-        StartCoroutine(DestroyProjectile(1));
+        StartCoroutine(DestroyProjectile(0));  // 立即消失
     }
 
     protected override void OnCollideOther(Collider2D other)
     {
         SoundManager.PlaySfx(soundHitNothing, soundHitNothingVolume);
-        StartCoroutine(DestroyProjectile(3));
+        StartCoroutine(DestroyProjectile(0));  // 立即消失
         if (parentToHitObject)
             transform.parent = other.gameObject.transform;
 

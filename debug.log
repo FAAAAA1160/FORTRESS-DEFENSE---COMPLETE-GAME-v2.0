@@ -38,3 +38,197 @@
 [0403/234022.410:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
 [0403/234022.410:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
 [0403/234022.474:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 64ms
+[0404/015128.652:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0404/015128.657:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 5ms
+[0404/015128.657:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0404/015128.657:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0404/015128.657:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0404/015128.657:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 1ms
+[0404/015128.657:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0404/015128.714:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 57ms
+[0410/132246.775:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0410/132246.779:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 5ms
+[0410/132246.779:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0410/132246.784:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 4ms
+[0410/132246.784:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0410/132246.788:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 5ms
+[0410/132246.789:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0410/132246.847:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 59ms
+[0410/132424.670:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0410/132424.673:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 3ms
+[0410/132424.673:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0410/132424.673:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0410/132424.673:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0410/132424.673:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0410/132424.673:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0410/132424.719:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 46ms
+[0410/144819.369:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0410/144819.373:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 4ms
+[0410/144819.373:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0410/144819.378:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 5ms
+[0410/144819.378:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0410/144819.383:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 5ms
+[0410/144819.383:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0410/144819.450:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 68ms
+[0411/143829.584:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0411/143829.602:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 17ms
+[0411/143829.602:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0411/143829.606:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 5ms
+[0411/143829.606:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0411/143829.611:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 5ms
+[0411/143829.611:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0411/143829.671:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 59ms
+[0411/143830.533:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0411/143830.537:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 4ms
+[0411/143830.537:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0411/143830.537:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0411/143830.537:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0411/143830.537:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0411/143830.537:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0411/143830.581:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 44ms
+[0411/143833.126:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0411/143833.130:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 4ms
+[0411/143833.130:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0411/143833.130:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0411/143833.130:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0411/143833.130:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0411/143833.130:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0411/143833.175:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 46ms
+[0411/143835.685:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0411/143835.688:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 4ms
+[0411/143835.688:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0411/143835.689:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0411/143835.689:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0411/143835.689:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0411/143835.689:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0411/143835.735:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 46ms
+[0411/143836.234:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0411/143836.238:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 5ms
+[0411/143836.239:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0411/143836.239:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0411/143836.239:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0411/143836.239:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0411/143836.239:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0411/143836.383:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 144ms
+[0411/143836.760:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0411/143836.771:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 11ms
+[0411/143836.771:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0411/143836.772:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0411/143836.772:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0411/143836.772:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0411/143836.772:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0411/143836.902:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 130ms
+[0411/143837.454:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0411/143837.462:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 7ms
+[0411/143837.462:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0411/143837.463:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0411/143837.463:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0411/143837.463:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0411/143837.463:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0411/143837.548:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 84ms
+[0411/143901.422:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0411/143901.439:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 17ms
+[0411/143901.439:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0411/143901.440:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 1ms
+[0411/143901.440:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0411/143901.440:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0411/143901.440:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0411/143901.739:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 299ms
+[0411/144227.634:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0411/144227.638:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 4ms
+[0411/144227.638:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0411/144227.639:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0411/144227.639:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0411/144227.639:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0411/144227.639:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0411/144227.705:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 67ms
+[0411/144343.023:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0411/144343.025:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 3ms
+[0411/144343.025:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0411/144343.025:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0411/144343.025:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0411/144343.025:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0411/144343.025:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0411/144343.068:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 42ms
+[0411/144644.343:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0411/144644.346:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 2ms
+[0411/144644.346:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0411/144644.346:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0411/144644.346:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0411/144644.346:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0411/144644.346:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0411/144644.386:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 41ms
+[0411/145321.711:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0411/145321.714:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 3ms
+[0411/145321.714:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0411/145321.714:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0411/145321.714:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0411/145321.715:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0411/145321.715:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0411/145321.768:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 54ms
+[0413/142151.924:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0413/142151.942:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 17ms
+[0413/142151.942:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0413/142151.947:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 5ms
+[0413/142151.947:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0413/142151.951:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 5ms
+[0413/142151.951:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0413/142152.014:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 62ms
+[0413/143455.179:INFO:gin\isolate_holder.cc:165] SetPartitionAllocOomCallback and RegisterIsolateHolder
+[0413/150209.217:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0413/150209.221:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 5ms
+[0413/150209.221:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0413/150209.222:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0413/150209.222:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0413/150209.222:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0413/150209.222:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0413/150209.283:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 62ms
+[0413/171500.355:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0413/171500.357:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 3ms
+[0413/171500.357:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0413/171500.358:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0413/171500.358:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0413/171500.358:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0413/171500.358:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0413/171500.410:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 52ms
+[0413/171505.851:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0413/171505.854:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 4ms
+[0413/171505.854:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0413/171505.854:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0413/171505.854:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0413/171505.855:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0413/171505.855:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0413/171505.904:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 49ms
+[0413/172138.901:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0413/172138.903:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 3ms
+[0413/172138.904:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0413/172138.904:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0413/172138.904:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0413/172138.904:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0413/172138.904:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0413/172138.952:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 48ms
+[0413/173503.194:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0413/173503.196:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 3ms
+[0413/173503.196:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0413/173503.196:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0413/173503.196:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0413/173503.196:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0413/173503.196:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0413/173503.239:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 43ms
+[0413/173510.246:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0413/173510.249:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 2ms
+[0413/173510.249:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0413/173510.249:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 1ms
+[0413/173510.249:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0413/173510.249:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0413/173510.249:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0413/173510.298:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 48ms
+[0413/173511.662:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: basicStartupComplete, start
+[0413/173511.666:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: basicStartupComplete, end, latency: 4ms
+[0413/173511.666:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: initializeICU, start
+[0413/173511.666:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: initializeICU, end, latency: 0ms
+[0413/173511.666:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: loadV8Snapshot, start
+[0413/173511.666:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: loadV8Snapshot, end, latency: 0ms
+[0413/173511.666:INFO:aha\components\metrics\metrics_base.cc:52] [startup] metric: crashReporterStartup, start
+[0413/173511.723:INFO:aha\components\metrics\metrics_base.cc:64] [startup] metric: crashReporterStartup, end, latency: 56ms
+[0413/174650.810:INFO:gin\isolate_holder.cc:165] SetPartitionAllocOomCallback and RegisterIsolateHolder

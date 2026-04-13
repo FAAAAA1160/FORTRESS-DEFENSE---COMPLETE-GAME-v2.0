@@ -28,6 +28,13 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
     [Range(0, 1)]
     public float criticalRate = 0.1f;
     public Transform firePostion;
+    
+    [Header("SHOOTING MODE")]
+    [Tooltip("使用直线射击（true=直线飞行，false=抛物线飞行）")]
+    public bool useStraightShot = true;
+    [Tooltip("让Archer旋转指向敌人")]
+    public bool rotateToTarget = true;
+    
     [Space]
     [Header("Sound")]
     public float soundShootVolume = 0.5f;
@@ -153,7 +160,7 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
 
     IEnumerator StunCo(float time)
     {
-        AnimSetTrigger("stun");
+        // AnimSetTrigger("stun");
         isStunning = true;
         yield return new WaitForSeconds(time);
         isStunning = false;
@@ -161,7 +168,7 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
 
     public override void StunManuallyOn()
     {
-        AnimSetTrigger("stun");
+        // AnimSetTrigger("stun");
         isStunning = true;
     }
 
@@ -177,9 +184,9 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
 
     void HandleAnimation()
     {
-        AnimSetFloat("speed", Mathf.Abs(velocity.x));
-        AnimSetBool("isRunning", Mathf.Abs(velocity.x) > walkSpeed);
-        AnimSetBool("isStunning", isStunning);
+        // AnimSetFloat("speed", Mathf.Abs(velocity.x));
+        // AnimSetBool("isRunning", Mathf.Abs(velocity.x) > walkSpeed);
+        // AnimSetBool("isStunning", isStunning);
     }
 
     public void SetForce(float x, float y)
@@ -202,9 +209,9 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
         foreach (var col in cols)
             col.enabled = false;
 
-        AnimSetBool("isDead", true);
-        if (Random.Range(0, 2) == 1)
-            AnimSetTrigger("die2");
+        // AnimSetBool("isDead", true);
+        // if (Random.Range(0, 2) == 1)
+        //     AnimSetTrigger("die2");
 
         if (enemyEffect == ENEMYEFFECT.BURNING)
             return;
@@ -216,7 +223,7 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
         }
 
         StopAllCoroutines();
-        StartCoroutine(DisableEnemy(AnimationHelper.getAnimationLength(anim, "Die") + 2f));
+        StartCoroutine(DisableEnemy(2f));
     }
 
     public override void Hit(Vector2 force, bool pushBack = false, bool knockDownRagdoll = false, bool shock = false)
@@ -228,7 +235,7 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
         if (isDead)
             return;
 
-        AnimSetTrigger("hit");
+        // AnimSetTrigger("hit");
 
         if (knockDownRagdoll)
             ;
@@ -316,7 +323,7 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
                 if (target)
                 {
                     Shoot();
-                    yield return new WaitForSeconds(0.2f);
+                    yield return null;  // 移除0.2秒延迟，改为只等待一帧
                 }
             }
         }
@@ -324,7 +331,7 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
 
     public void Victory()
     {
-        anim.SetBool("victory", true);
+        // anim.SetBool("victory", true);
     }
 
     public void Shoot()
@@ -348,65 +355,80 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
         mouseTempLook.x *= (isFacingRight() ? -1 : 1);
         yield return null;
 
-
-
         Vector2 fromPosition = firePostion.position;
         Vector2 target = autoShootPoint + aimOffset;
 
+        float beginAngle;
 
-        float beginAngle = Vector2ToAngle(target - fromPosition);
-        //Debug.LogError("beginAngle" + beginAngle);
-        Vector2 ballPos = fromPosition;
-
-
-        float cloestAngleDistance = int.MaxValue;
-
-        bool checkingPerAngle = true;
-        
-        while (checkingPerAngle)
+        if (useStraightShot)
         {
-            int k = 0;
-            Vector2 lastPos = fromPosition;
-            bool isCheckingAngle = true;
-            float clostestDistance = int.MaxValue;
+            // 直线射击：直接计算从发射点到目标点的角度
+            beginAngle = Vector2ToAngle(target - fromPosition);
+        }
+        else
+        {
+            // 抛物线射击：计算最佳角度
+            beginAngle = Vector2ToAngle(target - fromPosition);
+            //Debug.LogError("beginAngle" + beginAngle);
+            Vector2 ballPos = fromPosition;
 
-            while (isCheckingAngle)
+            float cloestAngleDistance = int.MaxValue;
+
+            bool checkingPerAngle = true;
+            
+            while (checkingPerAngle)
             {
-                Vector2 shotForce = force * AngleToVector2(beginAngle);
-                x1 = ballPos.x + shotForce.x * Time.fixedDeltaTime * (stepCheck * k);    //X position for each point is found
-                y1 = ballPos.y + shotForce.y * Time.fixedDeltaTime * (stepCheck * k) - (-(Physics2D.gravity.y * gravityScale) / 2f * Time.fixedDeltaTime * Time.fixedDeltaTime * (stepCheck * k) * (stepCheck * k));    //Y position for each point is found
+                int k = 0;
+                Vector2 lastPos = fromPosition;
+                bool isCheckingAngle = true;
+                float clostestDistance = int.MaxValue;
 
-                float _distance = Vector2.Distance(target, new Vector2(x1, y1));
-                if (_distance < clostestDistance)
-                    clostestDistance = _distance;
+                while (isCheckingAngle)
+                {
+                    Vector2 shotForce = force * AngleToVector2(beginAngle);
+                    x1 = ballPos.x + shotForce.x * Time.fixedDeltaTime * (stepCheck * k);    //X position for each point is found
+                    y1 = ballPos.y + shotForce.y * Time.fixedDeltaTime * (stepCheck * k) - (-(Physics2D.gravity.y * gravityScale) / 2f * Time.fixedDeltaTime * Time.fixedDeltaTime * (stepCheck * k) * (stepCheck * k));    //Y position for each point is found
 
-                if ((y1 < lastPos.y) && (y1 < target.y))
-                    isCheckingAngle = false;
+                    float _distance = Vector2.Distance(target, new Vector2(x1, y1));
+                    if (_distance < clostestDistance)
+                        clostestDistance = _distance;
+
+                    if ((y1 < lastPos.y) && (y1 < target.y))
+                        isCheckingAngle = false;
+                    else
+                        k++;
+
+                    lastPos = new Vector2(x1, y1);
+                }
+
+                if (clostestDistance >= cloestAngleDistance)
+                    checkingPerAngle = false;
                 else
-                    k++;
+                {
+                    cloestAngleDistance = clostestDistance;
 
-                lastPos = new Vector2(x1, y1);
+                    if (isTargetRight)
+                        beginAngle += stepAngle;
+                    else
+                        beginAngle -= stepAngle;
+                }
             }
 
-            if (clostestDistance >= cloestAngleDistance)
-                checkingPerAngle = false;
-            else
-            {
-                cloestAngleDistance = clostestDistance;
-
-                if (isTargetRight)
-                    beginAngle += stepAngle;
-                else
-                    beginAngle -= stepAngle;
-            }
+            //set ik spine
+            var lookAt = AngleToVector2(beginAngle) * 10;
+            lookAt.x *= (isFacingRight() ? -1 : 1);
         }
 
-        //set ik spine
-        var lookAt = AngleToVector2(beginAngle) * 10;
-        lookAt.x *= (isFacingRight() ? -1 : 1);
+        // 让Archer旋转指向敌人
+        if (rotateToTarget)
+        {
+            Vector2 direction = -(autoShootPoint - fromPosition).normalized;
+            float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
+            transform.rotation = Quaternion.Euler(0, 0, angle);
+        }
 
         yield return null;
-        anim.SetTrigger("shoot");
+        // anim.SetTrigger("shoot");
         
         bool isCritical = false;
         if (Random.Range(0f, 1f) < criticalRate)
@@ -417,20 +439,22 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
         ArrowProjectile _tempArrow;
         WeaponEffect _finalWeaponEffect = weaponEffect;
 
-        //_tempArrow = Instantiate(arrow, fromPosition, Quaternion.identity);
+        // 根据射击模式设置箭矢的重力
+        float arrowGravity = useStraightShot ? 0f : gravityScale;
+
         NumberArrow _finalNumberArrow = BoostItemUI.Instance && BoostItemUI.Instance.currentNumberOfArrows == NumberArrow.Double ? NumberArrow.Double : numberArrow;
         switch (_finalNumberArrow)
         {
             case NumberArrow.Double:
                 _tempArrow = Instantiate(arrow, fromPosition, Quaternion.identity);
-                _tempArrow.Init(damageMin, damageMax, force * AngleToVector2(beginAngle + 1.5f), gravityScale, isCritical, weaponEffect, BoostItemUI.Instance.currentEffect, target.y);
+                _tempArrow.Init(damageMin, damageMax, force * AngleToVector2(beginAngle + 1.5f), arrowGravity, isCritical, weaponEffect, BoostItemUI.Instance.currentEffect, target.y);
                 //shot second arrow
                 _tempArrow = Instantiate(arrow, fromPosition, Quaternion.identity);
-                _tempArrow.Init(damageMin, damageMax, force * AngleToVector2(beginAngle - 1.5f), gravityScale, isCritical, weaponEffect, BoostItemUI.Instance.currentEffect, target.y);
+                _tempArrow.Init(damageMin, damageMax, force * AngleToVector2(beginAngle - 1.5f), arrowGravity, isCritical, weaponEffect, BoostItemUI.Instance.currentEffect, target.y);
                 break;
             default:
                 _tempArrow = Instantiate(arrow, fromPosition, Quaternion.identity);
-                _tempArrow.Init(damageMin, damageMax, force * AngleToVector2(beginAngle), gravityScale, isCritical, weaponEffect, BoostItemUI.Instance.currentEffect, target.y);
+                _tempArrow.Init(damageMin, damageMax, force * AngleToVector2(beginAngle), arrowGravity, isCritical, weaponEffect, BoostItemUI.Instance.currentEffect, target.y);
                 break;
         }
 
@@ -445,14 +469,14 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
         isAvailable = false;
         lastShoot = Time.time;
         isLoading = true;
-        yield return new WaitForSeconds(0.1f);
-        anim.SetBool("isLoading", true);
+        // yield return new WaitForSeconds(0.1f);
+        // anim.SetBool("isLoading", true);
 
         while ( Time.time < (lastShoot + shootRate)) { yield return null; }
 
-        anim.SetBool("isLoading", false);
+        // anim.SetBool("isLoading", false);
 
-        yield return new WaitForSeconds(0.2f);
+        // yield return new WaitForSeconds(0.2f);
 
         isAvailable = true;
         isLoading = false;

@@ -14,7 +14,7 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
     public float shootRate = 1;
     public float force = 20;
     public Vector2 aimOffset = new Vector2(0.1f, 0.1f);
-    public GameObject iconIce, iconPoison, iconDoubleArrow;
+    public GameObject iconIce, iconPoison, iconDoubleArrow, iconAoe;
     public WeaponEffect weaponEffect;
     [ReadOnly] public int damageMin, damageMax;
     [Tooltip("aim target postion = target position + animOffset")]
@@ -81,6 +81,7 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
 
         iconIce.SetActive(weaponEffect.effectType == WEAPON_EFFECT.FREEZE);
         iconPoison.SetActive(weaponEffect.effectType == WEAPON_EFFECT.POISON);
+        iconAoe.SetActive(weaponEffect.effectType == WEAPON_EFFECT.AOE);
         iconDoubleArrow.SetActive(numberArrow == NumberArrow.Double);
         StartCoroutine(AutoCheckAndShoot());
 

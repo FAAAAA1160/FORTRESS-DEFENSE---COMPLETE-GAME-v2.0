@@ -6,7 +6,7 @@ using System.Collections.Generic;
 using UnityEngine;
 
 public enum NumberArrow { Single, Double }
-public enum WEAPON_EFFECT { NONE, POISON, FREEZE, LIGHTING }
+public enum WEAPON_EFFECT { NONE, POISON, FREEZE, LIGHTING, AOE }
 
 [System.Serializable]
 public class WeaponEffect
@@ -26,4 +26,8 @@ public class WeaponEffect
     [Range(0f, 1f)]
     public float freezeChance = 0.1f;
     public float freezeTime = 5;
+
+    [Header("AOE - 范围伤害")]
+    public float aoeRadius = 2f;
+    public GameObject aoeEffectPrefab;
 }

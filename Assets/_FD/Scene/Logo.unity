@@ -4761,7 +4761,7 @@ PrefabInstance:
         type: 3}
       propertyPath: backgroundSprite
       value: 
-      objectReference: {fileID: 21300000, guid: 819a86761329b794f93bb189d863d825,
+      objectReference: {fileID: 2366697923608781868, guid: 6108cb918a0d6714ba132c68a623dcf4,
         type: 3}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -10491,7 +10491,7 @@ PrefabInstance:
         type: 3}
       propertyPath: backgroundSprite
       value: 
-      objectReference: {fileID: 21300000, guid: 5be1e0fc71c022242992f95a2e6ef815,
+      objectReference: {fileID: 2366697923608781868, guid: 6108cb918a0d6714ba132c68a623dcf4,
         type: 3}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -13502,7 +13502,7 @@ PrefabInstance:
         type: 3}
       propertyPath: backgroundSprite
       value: 
-      objectReference: {fileID: 2366697923608781868, guid: 6108cb918a0d6714ba132c68a623dcf4,
+      objectReference: {fileID: -4803048879053243173, guid: 6c07a6c6486e36141856646638065e12,
         type: 3}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}

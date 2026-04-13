@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -410,7 +410,7 @@ public class Enemy : MonoBehaviour,ICanTakeDamage, IListener {
 
 	IEnumerator UnFreezeCo(float time)
     {
-        AnimSetBool("isFreezing", true);
+        //AnimSetBool("isFreezing", true);
 
         if (enemyEffect != ENEMYEFFECT.FREEZE)
 			yield break;
@@ -424,7 +424,7 @@ public class Enemy : MonoBehaviour,ICanTakeDamage, IListener {
 			return;
 		
 		enemyEffect = ENEMYEFFECT.NONE;
-        AnimSetBool("isFreezing", false);
+        //AnimSetBool("isFreezing", false);
     }
 
     #endregion
@@ -450,7 +450,7 @@ public class Enemy : MonoBehaviour,ICanTakeDamage, IListener {
 
     IEnumerator UnLightingCo(float time)
     {
-        AnimSetBool("isLighting", true);
+        //AnimSetBool("isLighting", true);
 
         if (enemyEffect != ENEMYEFFECT.FREEZE)
             yield break;
@@ -465,7 +465,7 @@ public class Enemy : MonoBehaviour,ICanTakeDamage, IListener {
             return;
 
         enemyEffect = ENEMYEFFECT.NONE;
-        AnimSetBool("isLighting", false);
+        //AnimSetBool("isLighting", false);
     }
 
     #endregion
@@ -546,7 +546,7 @@ public class Enemy : MonoBehaviour,ICanTakeDamage, IListener {
 
     IEnumerator PoisonCo(float time)
     {
-        AnimSetBool("isPoisoning", true);
+        //AnimSetBool("isPoisoning", true);
         multipleSpeed = poisonSlowSpeed;
         if (enemyEffect != ENEMYEFFECT.POISON)
             yield break;
@@ -589,7 +589,7 @@ public class Enemy : MonoBehaviour,ICanTakeDamage, IListener {
         if (enemyEffect != ENEMYEFFECT.POISON)
             return;
 
-        AnimSetBool("isPoisoning", false);
+        //AnimSetBool("isPoisoning", false);
         multipleSpeed = 1;
 
         enemyEffect = ENEMYEFFECT.NONE;
@@ -703,17 +703,8 @@ public class Enemy : MonoBehaviour,ICanTakeDamage, IListener {
             {
                 switch (forceEffect!= WEAPON_EFFECT.NONE? forceEffect : weaponEffect.effectType)
                 {
-                    case WEAPON_EFFECT.POISON:
-                        if (Random.Range(0f, 1f) <= weaponEffect.poisonChance)
-                            Poison(weaponEffect.poisonDamagePerSec, weaponEffect.poisonTime, instigator);
-                        return;
-                    case WEAPON_EFFECT.FREEZE:
-                        if (Random.Range(0f, 1f) <= weaponEffect.freezeChance)
-                            Freeze(weaponEffect.freezeTime, instigator);
-                        return;
-                    case WEAPON_EFFECT.LIGHTING:
-                        Lighting(0.5f, instigator);
-                        //AnimSetTrigger("isLighting");
+                    case WEAPON_EFFECT.AOE:
+                        // AOE伤害在ArrowProjectile中处理
                         break;
                     default:
                         break;

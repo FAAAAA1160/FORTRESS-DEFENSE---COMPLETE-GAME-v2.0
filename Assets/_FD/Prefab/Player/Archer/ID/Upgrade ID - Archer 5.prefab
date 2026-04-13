@@ -24,12 +24,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4106464439383874929}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 1.5769943, y: -1.4147166, z: -0.25402766}
   m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &-8493228012531445255
 MonoBehaviour:
@@ -48,7 +49,7 @@ MonoBehaviour:
   criticalDamagePercent: 15
   numberOfArrow: 0
   weaponEffect:
-    effectType: 2
+    effectType: 4
     normalDamageMin: 30
     normalDamageMax: 50
     poisonChance: 1
@@ -56,6 +57,9 @@ MonoBehaviour:
     poisonDamagePerSec: 80
     freezeChance: 1
     freezeTime: 6
+    aoeRadius: 10
+    aoeEffectPrefab: {fileID: 2123164202128918392, guid: 1a4d66824284cf64f82255e23bf087ab,
+      type: 3}
   UpgradeSteps:
   - price: 35
     rangeDamageStep: 1

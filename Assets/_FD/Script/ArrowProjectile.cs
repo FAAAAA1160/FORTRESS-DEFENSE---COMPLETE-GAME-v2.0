@@ -166,6 +166,21 @@ public class ArrowProjectile : Projectile, IListener, ICanTakeDamage
 
         takedamage.TakeDamage(Damage, Vector2.zero, transform.position, Owner,BODYPART.NONE, arrowEffect, forceEffect);
         SoundManager.PlaySfx(soundHitEnemy, soundHitEnemyVolume);
+        
+        // 范围伤害逻辑
+        if (arrowEffect != null && arrowEffect.effectType == WEAPON_EFFECT.AOE)
+        {
+            Debug.Log("[AOE] 检测到AOE特效，准备执行范围伤害");
+            ApplyAoeDamage(transform.position, Damage);
+        }
+        else
+        {
+            if (arrowEffect == null)
+                Debug.LogWarning("[AOE] arrowEffect为null");
+            else if (arrowEffect.effectType != WEAPON_EFFECT.AOE)
+                Debug.Log($"[AOE] effectType不是AOE，当前为: {arrowEffect.effectType}");
+        }
+
         StartCoroutine(DestroyProjectile(0));
 
         if (parentToHitObject)
@@ -175,6 +190,42 @@ public class ArrowProjectile : Projectile, IListener, ICanTakeDamage
         {
             arrowImage.sprite = hitImageBlood;
         }
+    }
+
+    void ApplyAoeDamage(Vector2 hitPoint, int damage)
+    {
+        Debug.Log($"[AOE] 触发AOE伤害 - 位置:{hitPoint}, 半径:{arrowEffect.aoeRadius}, 伤害:{damage}");
+        
+        // 生成AOE特效
+        if (arrowEffect.aoeEffectPrefab != null)
+        {
+            GameObject aoeEffect = Instantiate(arrowEffect.aoeEffectPrefab, hitPoint, Quaternion.identity);
+            Destroy(aoeEffect, 2f);  // 2秒后销毁特效
+            Debug.Log("[AOE] 生成特效成功");
+        }
+        else
+        {
+            Debug.LogWarning("[AOE] 未设置特效预制体");
+        }
+
+        // 获取范围内的所有敌人
+        Collider2D[] hits = Physics2D.OverlapCircleAll(hitPoint, arrowEffect.aoeRadius, LayerCollision);
+        Debug.Log($"[AOE] 检测到 {hits.Length} 个碰撞体");
+        
+        int damageCount = 0;
+        foreach (var hit in hits)
+        {
+            if (hit.gameObject == gameObject) continue;  // 跳过自己
+            
+            var targetDamage = hit.gameObject.GetComponent<ICanTakeDamage>();
+            if (targetDamage != null && hit.gameObject != Owner)
+            {
+                targetDamage.TakeDamage(damage, Vector2.zero, hitPoint, Owner, BODYPART.NONE, null, WEAPON_EFFECT.NONE);
+                damageCount++;
+                Debug.Log($"[AOE] 对 {hit.gameObject.name} 造成 {damage} 点伤害");
+            }
+        }
+        Debug.Log($"[AOE] 总共对 {damageCount} 个敌人造成伤害");
     }
 
     protected override void OnCollideTakeDamageBodyPart(Collider2D other, ICanTakeDamageBodyPart takedamage)

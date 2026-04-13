@@ -220,8 +220,8 @@ public class SmartEnemyGrounded : Enemy, ICanTakeDamage {
 
 	void HandleAnimation(){
 		AnimSetFloat ("speed", Mathf.Abs (velocity.x));
-		AnimSetBool ("isRunning", Mathf.Abs (velocity.x) > walkSpeed);
-        AnimSetBool("isStunning", isStunning);
+		// AnimSetBool ("isRunning", Mathf.Abs (velocity.x) > walkSpeed);
+        // AnimSetBool("isStunning", isStunning);
     }
 
 	public void SetForce(float x, float y){

@@ -4,8 +4,9 @@ using UnityEngine;
 
 public class ArrowProjectile : Projectile, IListener, ICanTakeDamage
 {
-    public Sprite hitImageBlood;
     public SpriteRenderer arrowImage;
+    Sprite originalSprite;
+    Vector3 originalScale;
     Vector2 oldPos;
      int Damage = 30;
     public GameObject DestroyEffect;
@@ -28,10 +29,25 @@ public class ArrowProjectile : Projectile, IListener, ICanTakeDamage
     WeaponEffect arrowEffect;
     float disableAtYPos = -1;
     WEAPON_EFFECT forceEffect;
+    
+    void Awake()
+    {
+        if (arrowImage != null)
+            originalSprite = arrowImage.sprite;
+        originalScale = transform.localScale;
+    }
+    
     void OnEnable()
     {
+        StopAllCoroutines();  // 停止所有协程，防止竞态条件
         timeToLiveCounter = timeToLive;
         isHit = false;
+        disableAtYPos = -1;
+        oldPos = transform.position;
+        
+        if (arrowImage != null && originalSprite != null)
+            arrowImage.sprite = originalSprite;
+        transform.localScale = originalScale;
 
         if (rig == null)
             rig = GetComponent<Rigidbody2D>();
@@ -40,6 +56,15 @@ public class ArrowProjectile : Projectile, IListener, ICanTakeDamage
 
     public void Init(int damageMin, int damageMax, Vector2 velocityForce, float gravityScale, bool isCritical, WeaponEffect _arrowEffect, WEAPON_EFFECT _forceEffect = WEAPON_EFFECT.NONE, float _disableAtYPos = - 1)
     {
+        StopAllCoroutines();  // 停止所有协程，防止竞态条件
+        isHit = false;
+        timeToLiveCounter = timeToLive;
+        oldPos = transform.position;
+        
+        if (arrowImage != null && originalSprite != null)
+            arrowImage.sprite = originalSprite;
+        transform.localScale = originalScale;
+        
         arrowEffect = _arrowEffect;
         forceEffect = _forceEffect;
         Damage = Random.Range(damageMin, damageMax);
@@ -47,7 +72,10 @@ public class ArrowProjectile : Projectile, IListener, ICanTakeDamage
         rig = GetComponent<Rigidbody2D>();
         rig.gravityScale = gravityScale;
         rig.linearVelocity = velocityForce;
+        rig.isKinematic = false;
         disableAtYPos = _disableAtYPos;
+        
+        transform.parent = null;
     }
 
     void Start()
@@ -161,76 +189,48 @@ public class ArrowProjectile : Projectile, IListener, ICanTakeDamage
 
     protected override void OnCollideTakeDamage(Collider2D other, ICanTakeDamage takedamage)
     {
-        //Debug.LogError(other.name);
         base.OnCollideTakeDamage(other, takedamage);
 
         takedamage.TakeDamage(Damage, Vector2.zero, transform.position, Owner,BODYPART.NONE, arrowEffect, forceEffect);
         SoundManager.PlaySfx(soundHitEnemy, soundHitEnemyVolume);
         
-        // 范围伤害逻辑
         if (arrowEffect != null && arrowEffect.effectType == WEAPON_EFFECT.AOE)
         {
-            Debug.Log("[AOE] 检测到AOE特效，准备执行范围伤害");
             ApplyAoeDamage(transform.position, Damage);
-        }
-        else
-        {
-            if (arrowEffect == null)
-                Debug.LogWarning("[AOE] arrowEffect为null");
-            else if (arrowEffect.effectType != WEAPON_EFFECT.AOE)
-                Debug.Log($"[AOE] effectType不是AOE，当前为: {arrowEffect.effectType}");
         }
 
         StartCoroutine(DestroyProjectile(0));
 
         if (parentToHitObject)
             transform.parent = other.gameObject.transform;
-
-        if (arrowImage && hitImageBlood)
-        {
-            arrowImage.sprite = hitImageBlood;
-        }
     }
 
     void ApplyAoeDamage(Vector2 hitPoint, int damage)
     {
-        Debug.Log($"[AOE] 触发AOE伤害 - 位置:{hitPoint}, 半径:{arrowEffect.aoeRadius}, 伤害:{damage}");
-        
         // 生成AOE特效
         if (arrowEffect.aoeEffectPrefab != null)
         {
             GameObject aoeEffect = Instantiate(arrowEffect.aoeEffectPrefab, hitPoint, Quaternion.identity);
-            Destroy(aoeEffect, 2f);  // 2秒后销毁特效
-            Debug.Log("[AOE] 生成特效成功");
-        }
-        else
-        {
-            Debug.LogWarning("[AOE] 未设置特效预制体");
+            Destroy(aoeEffect, 2f);
         }
 
         // 获取范围内的所有敌人
         Collider2D[] hits = Physics2D.OverlapCircleAll(hitPoint, arrowEffect.aoeRadius, LayerCollision);
-        Debug.Log($"[AOE] 检测到 {hits.Length} 个碰撞体");
         
-        int damageCount = 0;
         foreach (var hit in hits)
         {
-            if (hit.gameObject == gameObject) continue;  // 跳过自己
+            if (hit.gameObject == gameObject) continue;
             
             var targetDamage = hit.gameObject.GetComponent<ICanTakeDamage>();
             if (targetDamage != null && hit.gameObject != Owner)
             {
                 targetDamage.TakeDamage(damage, Vector2.zero, hitPoint, Owner, BODYPART.NONE, null, WEAPON_EFFECT.NONE);
-                damageCount++;
-                Debug.Log($"[AOE] 对 {hit.gameObject.name} 造成 {damage} 点伤害");
             }
         }
-        Debug.Log($"[AOE] 总共对 {damageCount} 个敌人造成伤害");
     }
 
     protected override void OnCollideTakeDamageBodyPart(Collider2D other, ICanTakeDamageBodyPart takedamage)
     {
-        
         base.OnCollideTakeDamageBodyPart(other, takedamage);
         WeaponEffect weaponEffect = new WeaponEffect();
         takedamage.TakeDamage(Damage, force, transform.position, Owner);
@@ -238,11 +238,6 @@ public class ArrowProjectile : Projectile, IListener, ICanTakeDamage
 
         if (parentToHitObject)
             transform.parent = other.gameObject.transform;
-
-        if (arrowImage && hitImageBlood)
-        {
-            arrowImage.sprite = hitImageBlood;
-        }
     }
 
     bool isStop = false;

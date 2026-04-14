@@ -80,9 +80,9 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 847306227
-  m_SortingLayer: 4
-  m_SortingOrder: 10
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8906495338295885449, guid: a6c7ee08890fe4949be0741ce2e92a13,
     type: 3}
@@ -139,7 +139,6 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 9216
   Explosion: 0
-  hitImageBlood: {fileID: 21300000, guid: 678a1a147322104439940c838f461dd8, type: 3}
   arrowImage: {fileID: 3009410485888043090}
   DestroyEffect: {fileID: 0}
   pointToGivePlayer: 0

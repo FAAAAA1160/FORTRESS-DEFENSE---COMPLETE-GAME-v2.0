@@ -207,7 +207,7 @@ Transform:
   m_GameObject: {fileID: 2637103774915815932}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.426, y: 0.469, z: 0}
+  m_LocalPosition: {x: -0.43, y: 0.469, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -239,8 +239,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.1, y: 0.1, z: 0.1}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 522900555958502381}
   - {fileID: 1161124745993499652}
@@ -279,7 +279,7 @@ Transform:
   m_GameObject: {fileID: 3321014059430960748}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.53, y: -0.66, z: 0}
+  m_LocalPosition: {x: 3.53, y: -1.13, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -370,8 +370,8 @@ MonoBehaviour:
   isPlayerDetected: 0
   delayChasePlayerWhenDetect: 1
   checkTargetHelper: {fileID: 79100080461423384}
-  numberArrow: 0
-  shootRate: 0.01
+  numberArrow: 1
+  shootRate: 0.05
   force: 25
   aimOffset: {x: 0.1, y: 0.1}
   iconIce: {fileID: 773520490226876376}
@@ -407,6 +407,7 @@ MonoBehaviour:
   isAvailable: 1
   velocity: {x: 0, y: 0, z: 0}
   controller: {fileID: 0}
+  arrowPoolSize: 70
 --- !u!114 &79100080461423384
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -754,7 +755,7 @@ Transform:
   m_GameObject: {fileID: 8508392324562842942}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.469, z: 0}
+  m_LocalPosition: {x: 0, y: 0.05, z: 0}
   m_LocalScale: {x: 0.15, y: 0.15, z: 0.15}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -807,7 +808,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1162421180404511818, guid: 20f3d77f2ba84d746a3f61ae04785118,
     type: 3}

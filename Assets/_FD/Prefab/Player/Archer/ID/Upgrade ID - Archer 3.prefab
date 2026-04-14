@@ -47,18 +47,19 @@ MonoBehaviour:
   ID: Archer 3
   price: 30
   criticalDamagePercent: 10
-  numberOfArrow: 0
+  numberOfArrow: 1
   weaponEffect:
     effectType: 0
-    normalDamageMin: 12
-    normalDamageMax: 16
+    normalDamageMin: 8
+    normalDamageMax: 10
     poisonChance: 1
     poisonTime: 5
     poisonDamagePerSec: 80
     freezeChance: 1
     freezeTime: 5
     aoeRadius: 2
-    aoeEffectPrefab: {fileID: 0}
+    aoeEffectPrefab: {fileID: 2123164202128918392, guid: adca490b7ce5c444f83d0afe52a5a33a,
+      type: 3}
   UpgradeSteps:
   - price: 20
     rangeDamageStep: 1

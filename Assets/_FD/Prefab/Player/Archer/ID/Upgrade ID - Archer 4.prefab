@@ -50,8 +50,8 @@ MonoBehaviour:
   numberOfArrow: 0
   weaponEffect:
     effectType: 4
-    normalDamageMin: 20
-    normalDamageMax: 25
+    normalDamageMin: 70
+    normalDamageMax: 100
     poisonChance: 1
     poisonTime: 6
     poisonDamagePerSec: 15

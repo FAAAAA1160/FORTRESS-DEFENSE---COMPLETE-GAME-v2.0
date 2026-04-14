@@ -4750,7 +4750,7 @@ PrefabInstance:
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: defaultExp
-      value: 250
+      value: 200
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -4934,7 +4934,7 @@ PrefabInstance:
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[0].enemySpawns.Array.data[4].numberEnemy
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -10480,12 +10480,12 @@ PrefabInstance:
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: defaultExp
-      value: 200
+      value: 150
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -10511,7 +10511,7 @@ PrefabInstance:
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[1].enemySpawns.Array.size
-      value: 0
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -10551,7 +10551,7 @@ PrefabInstance:
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[1].enemySpawns.Array.data[0].rate
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -10561,7 +10561,7 @@ PrefabInstance:
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[1].enemySpawns.Array.data[1].rate
-      value: 1
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -10571,12 +10571,22 @@ PrefabInstance:
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[1].enemySpawns.Array.data[2].rate
-      value: 1
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[1].enemySpawns.Array.data[2].wait
-      value: 3
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
+        type: 3}
+      propertyPath: Waves.Array.data[1].enemySpawns.Array.data[3].rate
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
+        type: 3}
+      propertyPath: Waves.Array.data[1].enemySpawns.Array.data[3].wait
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -10606,19 +10616,25 @@ PrefabInstance:
         type: 3}
       propertyPath: Waves.Array.data[1].enemySpawns.Array.data[0].enemy
       value: 
-      objectReference: {fileID: 2742581098072274894, guid: e08cd14326358354b9acc253cee4fa3d,
+      objectReference: {fileID: 3924842065213229019, guid: e9c59e2fd78df8346a4f538953463f51,
         type: 3}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[1].enemySpawns.Array.data[1].enemy
       value: 
-      objectReference: {fileID: 3946748681848493890, guid: 76bd4471ba8a6d34cb7b57cb50b197dd,
+      objectReference: {fileID: 2742581098072274894, guid: e08cd14326358354b9acc253cee4fa3d,
         type: 3}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[1].enemySpawns.Array.data[2].enemy
       value: 
-      objectReference: {fileID: 3946748681848493890, guid: 76bd4471ba8a6d34cb7b57cb50b197dd,
+      objectReference: {fileID: 7965514550485599631, guid: 0b3d1e7795ef1cf40b031e4821bd133c,
+        type: 3}
+    - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
+        type: 3}
+      propertyPath: Waves.Array.data[1].enemySpawns.Array.data[3].enemy
+      value: 
+      objectReference: {fileID: 3924842065213229019, guid: e9c59e2fd78df8346a4f538953463f51,
         type: 3}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -10643,17 +10659,32 @@ PrefabInstance:
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[1].enemySpawns.Array.data[0].numberEnemy
-      value: 3
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[1].enemySpawns.Array.data[1].numberEnemy
-      value: 5
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[1].enemySpawns.Array.data[2].numberEnemy
-      value: 5
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
+        type: 3}
+      propertyPath: Waves.Array.data[1].enemySpawns.Array.data[3].numberEnemy
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
+        type: 3}
+      propertyPath: Waves.Array.data[1].enemySpawns.Array.data[0].customHealth
+      value: 300
+      objectReference: {fileID: 0}
+    - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
+        type: 3}
+      propertyPath: Waves.Array.data[1].enemySpawns.Array.data[1].customHealth
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: 4303716850688433470, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -13491,7 +13522,7 @@ PrefabInstance:
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: defaultExp
-      value: 150
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -26963,7 +26994,7 @@ PrefabInstance:
         type: 3}
       propertyPath: backgroundSprite
       value: 
-      objectReference: {fileID: 21300000, guid: 1753d909960c17b49b51c9900e9d1ab2,
+      objectReference: {fileID: -4803048879053243173, guid: 6c07a6c6486e36141856646638065e12,
         type: 3}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -27003,7 +27034,7 @@ PrefabInstance:
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[0].enemySpawns.Array.data[1].rate
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -27018,7 +27049,7 @@ PrefabInstance:
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[0].enemySpawns.Array.data[2].wait
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -27038,7 +27069,7 @@ PrefabInstance:
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[0].enemySpawns.Array.data[4].wait
-      value: 2
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -27130,25 +27161,25 @@ PrefabInstance:
         type: 3}
       propertyPath: Waves.Array.data[0].enemySpawns.Array.data[1].enemy
       value: 
-      objectReference: {fileID: 1384076305360503900, guid: 71d92f6a73d83a648b515b6a3ba1a113,
+      objectReference: {fileID: 2742581098072274894, guid: e08cd14326358354b9acc253cee4fa3d,
         type: 3}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[0].enemySpawns.Array.data[2].enemy
       value: 
-      objectReference: {fileID: 6095283598343155490, guid: 1d22479a8a9a454499d8b5f1c77eea2d,
+      objectReference: {fileID: 3924842065213229019, guid: e9c59e2fd78df8346a4f538953463f51,
         type: 3}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[0].enemySpawns.Array.data[3].enemy
       value: 
-      objectReference: {fileID: 7410894354902345084, guid: 0456569c346a8cc40b693ef04ff40a03,
+      objectReference: {fileID: 7965514550485599631, guid: 0b3d1e7795ef1cf40b031e4821bd133c,
         type: 3}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[0].enemySpawns.Array.data[4].enemy
       value: 
-      objectReference: {fileID: 3449677795528492924, guid: 754de641f17a8c04f9ecc8d5c4dc7bd2,
+      objectReference: {fileID: 8885830814786365834, guid: 8a42c3f4494766942b7362c1737df6f9,
         type: 3}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -27207,22 +27238,22 @@ PrefabInstance:
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[0].enemySpawns.Array.data[0].numberEnemy
-      value: 10
+      value: 99
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[0].enemySpawns.Array.data[1].numberEnemy
-      value: 1
+      value: 99
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[0].enemySpawns.Array.data[2].numberEnemy
-      value: 3
+      value: 99
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: Waves.Array.data[0].enemySpawns.Array.data[3].numberEnemy
-      value: 6
+      value: 99
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -27282,7 +27313,7 @@ PrefabInstance:
     - target: {fileID: 4303716850688433470, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5267146827094715520, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
@@ -40039,7 +40070,7 @@ PrefabInstance:
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}
       propertyPath: defaultExp
-      value: 100
+      value: 80
       objectReference: {fileID: 0}
     - target: {fileID: 972646172213389430, guid: 313302dcd7d3fb84699f5d9e9b6a52a2,
         type: 3}

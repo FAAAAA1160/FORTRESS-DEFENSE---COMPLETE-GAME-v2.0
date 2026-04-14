@@ -68,7 +68,7 @@ public class Enemy : MonoBehaviour,ICanTakeDamage, IListener {
 	[ReadOnly] public float gravity = 35f;
 	public float walkSpeed = 3;
 
-
+    
     [Header("Behavier")]
     public ATTACKTYPE attackType;
     public STARTBEHAVIOR startBehavior = STARTBEHAVIOR.WALK_LEFT;

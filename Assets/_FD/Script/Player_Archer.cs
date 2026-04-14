@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -62,7 +62,10 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
     [Header("New")]
     bool allowCheckAttack = true;
     bool isLoading = false;
-    // Start is called before the first frame update
+    [Header("Object Pool")]
+    public int arrowPoolSize = 50;
+    bool isPoolInitialized = false;
+    
     public override void Start()
     {
         base.Start();
@@ -83,6 +86,14 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
         iconPoison.SetActive(weaponEffect.effectType == WEAPON_EFFECT.POISON);
         iconAoe.SetActive(weaponEffect.effectType == WEAPON_EFFECT.AOE);
         iconDoubleArrow.SetActive(numberArrow == NumberArrow.Double);
+        
+        // 初始化箭矢对象池
+        if (arrow != null && !isPoolInitialized)
+        {
+            SpawnSystemHelper.PreloadObject(arrow.gameObject, arrowPoolSize);
+            isPoolInitialized = true;
+        }
+        
         StartCoroutine(AutoCheckAndShoot());
 
         //Do Get Upgrade
@@ -447,14 +458,20 @@ public class Player_Archer : Enemy, ICanTakeDamage, IListener
         switch (_finalNumberArrow)
         {
             case NumberArrow.Double:
-                _tempArrow = Instantiate(arrow, fromPosition, Quaternion.identity);
+                _tempArrow = SpawnSystemHelper.GetNextObject(arrow.gameObject).GetComponent<ArrowProjectile>();
+                _tempArrow.transform.position = fromPosition;
+                _tempArrow.transform.rotation = Quaternion.identity;
                 _tempArrow.Init(damageMin, damageMax, force * AngleToVector2(beginAngle + 1.5f), arrowGravity, isCritical, weaponEffect, BoostItemUI.Instance.currentEffect, target.y);
                 //shot second arrow
-                _tempArrow = Instantiate(arrow, fromPosition, Quaternion.identity);
+                _tempArrow = SpawnSystemHelper.GetNextObject(arrow.gameObject).GetComponent<ArrowProjectile>();
+                _tempArrow.transform.position = fromPosition;
+                _tempArrow.transform.rotation = Quaternion.identity;
                 _tempArrow.Init(damageMin, damageMax, force * AngleToVector2(beginAngle - 1.5f), arrowGravity, isCritical, weaponEffect, BoostItemUI.Instance.currentEffect, target.y);
                 break;
             default:
-                _tempArrow = Instantiate(arrow, fromPosition, Quaternion.identity);
+                _tempArrow = SpawnSystemHelper.GetNextObject(arrow.gameObject).GetComponent<ArrowProjectile>();
+                _tempArrow.transform.position = fromPosition;
+                _tempArrow.transform.rotation = Quaternion.identity;
                 _tempArrow.Init(damageMin, damageMax, force * AngleToVector2(beginAngle), arrowGravity, isCritical, weaponEffect, BoostItemUI.Instance.currentEffect, target.y);
                 break;
         }

@@ -151,7 +151,7 @@ Transform:
   m_GameObject: {fileID: 2637103774915815932}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.426, y: 0.469, z: 0}
+  m_LocalPosition: {x: -0.4, y: 0.53, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -316,6 +316,7 @@ MonoBehaviour:
   isAvailable: 1
   velocity: {x: 0, y: 0, z: 0}
   controller: {fileID: 0}
+  arrowPoolSize: 20
 --- !u!114 &79100080461423384
 MonoBehaviour:
   m_ObjectHideFlags: 0

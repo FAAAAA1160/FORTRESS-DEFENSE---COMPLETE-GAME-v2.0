@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -26,22 +26,39 @@ public class SpawnSystemHelper : MonoBehaviour {
 		}
 
 		int cursor = instance.poolCursors[uniqueId];
+		int startIndex = cursor;
+		
+		do
+		{
+			GameObject returnObj = instance.instantiatedObjects[uniqueId][cursor];
+			cursor++;
+			if(cursor >= instance.instantiatedObjects[uniqueId].Count)
+			{
+				cursor = 0;
+			}
+			
+			if(returnObj && !returnObj.activeSelf)
+			{
+				instance.poolCursors[uniqueId] = cursor;
+				if(activateObject)
+					returnObj.SetActive(true);
+				return returnObj;
+			}
+		} while(cursor != startIndex);
+
+		Debug.LogWarning("[CFX_SpawnSystem] All objects in pool are active! Consider increasing pool size: " + sourceObj.name);
+		
+		GameObject fallbackObj = instance.instantiatedObjects[uniqueId][instance.poolCursors[uniqueId]];
 		instance.poolCursors[uniqueId]++;
 		if(instance.poolCursors[uniqueId] >= instance.instantiatedObjects[uniqueId].Count)
 		{
 			instance.poolCursors[uniqueId] = 0;
 		}
-
-		GameObject returnObj = instance.instantiatedObjects[uniqueId][cursor];
-		if(activateObject)
-			#if UNITY_3_5
-			returnObj.SetActiveRecursively(true);
-			#else
-            if(returnObj)
-			returnObj.SetActive(true);
-			#endif
-
-		return returnObj;
+		
+		if(activateObject && fallbackObj)
+			fallbackObj.SetActive(true);
+		
+		return fallbackObj;
 	}
 
 	/// <summary>

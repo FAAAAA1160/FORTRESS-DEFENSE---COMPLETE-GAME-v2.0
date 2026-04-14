@@ -181,10 +181,16 @@ public class ArrowProjectile : Projectile, IListener, ICanTakeDamage
     protected override void OnCollideOther(Collider2D other)
     {
         SoundManager.PlaySfx(soundHitNothing, soundHitNothingVolume);
-        StartCoroutine(DestroyProjectile(0));  // 立即消失
+        
+        // AOE类型命中任何东西都会爆炸
+        if (arrowEffect != null && arrowEffect.effectType == WEAPON_EFFECT.AOE)
+        {
+            ApplyAoeDamage(transform.position, Damage);
+        }
+        
+        StartCoroutine(DestroyProjectile(0));
         if (parentToHitObject)
             transform.parent = other.gameObject.transform;
-
     }
 
     protected override void OnCollideTakeDamage(Collider2D other, ICanTakeDamage takedamage)
@@ -234,6 +240,13 @@ public class ArrowProjectile : Projectile, IListener, ICanTakeDamage
         base.OnCollideTakeDamageBodyPart(other, takedamage);
         WeaponEffect weaponEffect = new WeaponEffect();
         takedamage.TakeDamage(Damage, force, transform.position, Owner);
+        
+        // AOE类型命中任何东西都会爆炸
+        if (arrowEffect != null && arrowEffect.effectType == WEAPON_EFFECT.AOE)
+        {
+            ApplyAoeDamage(transform.position, Damage);
+        }
+        
         StartCoroutine(DestroyProjectile(0));
 
         if (parentToHitObject)
